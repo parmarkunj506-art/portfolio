@@ -1,0 +1,1 @@
+const b=document.getElementById('bar'),p=document.getElementById('pct'),l=document.getElementById('loader'),s=document.getElementById('site');let n=0;let t=setInterval(()=>{n=Math.min(100,n+5+Math.random()*12);b.style.width=n+'%';p.textContent=Math.floor(n)+'%';if(n>=100){clearInterval(t);setTimeout(()=>{l.classList.add('hide');s.classList.add('ready')},300)}},100);
